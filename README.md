@@ -10,7 +10,7 @@ The analysis reveals a statistically insignificant gap between school types. Stu
 <img width="270" height="63" alt="image" src="https://github.com/user-attachments/assets/82fbc03b-4d2b-44a8-9d67-e7d96520b675" />
 
 ### 2. Quality over Quantity: Study Time vs. Performance
-Higher study time does not automatically guarantee better results. I identified a significant group of "High-Efficiency Students" who achieved above-average scores despite studying fewer hours than the global average (15.97h).
+Higher study time does not automatically guarantee better results. I identified a significant group of "High-Efficiency Students" who achieved above-average scores despite studying fewer hours than the global average (19.97h).
 <img width="409" height="566" alt="image" src="https://github.com/user-attachments/assets/8b0e9934-e488-403c-817f-1d356222a0a7" />
 
 ### 3. Digital Advantage vs. Lifestyle Factors
